@@ -1,0 +1,490 @@
+@import url('https://fonts.googleapis.com/css2?family=Lavishly+Yours&family=Nunito:wght@400;700;800&display=swap');
+
+:root {
+  --bg: #FAF5F5;
+  --text: #1A1A2E;
+  --muted: #4B4B6B;
+  --blue: #2563EB;
+  --blue-light: #DBEAFE;
+  --purple: #A78BFA;
+  --purple-light: #EDE9FE;
+  --border: #E2E8F0;
+  --font-script: 'Lavishly Yours', cursive;
+  --font-body: 'Nunito', sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  font-family: var(--font-body);
+  color: var(--text);
+}
+
+/* ── Navbar ── */
+.navbar {
+  background-color: var(--text) !important;
+}
+
+.navbar-brand {
+  font-family: var(--font-script);
+  color: var(--bg) !important;
+  font-size: 1.4rem;
+}
+
+.nav-link {
+  color: var(--border) !important;
+  font-weight: 400;
+}
+
+.nav-link:hover {
+  color: var(--purple) !important;
+}
+
+.navbar-toggler {
+  background-color: var(--purple);
+  transition: transform 0.1s;
+}
+
+.navbar-toggler:hover {
+  cursor: pointer;
+  transform: scale(1.1);
+}
+
+.navbar-toggler:focus {
+  outline: none;
+}
+
+/* ── Hero ── */
+.intro {
+  text-align: center;
+  padding: 7rem 2rem 8rem;
+  position: relative;
+  overflow: hidden;
+  border-bottom: 1px solid var(--border);
+
+}
+
+/* decorative blobs using palette accents */
+.intro::before {
+  content: '';
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  background: var(--purple-light);
+  border-radius: 60% 40% 70% 30% / 50% 60% 40% 50%;
+  top: -60px;
+  right: -40px;
+  z-index: 0;
+}
+
+.intro::after {
+  content: '';
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background: var(--blue-light);
+  border-radius: 40% 60% 30% 70% / 60% 40% 50% 50%;
+  bottom: -30px;
+  left: -30px;
+  z-index: 0;
+}
+
+.intro h1,
+.intro p,
+.intro h2 {
+  position: relative;
+  z-index: 1;
+}
+
+.intro h1 {
+
+  font-weight: 800;
+  color: var(--text);
+}
+
+.intro p {
+  color: var(--muted);
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+/* ── Skills ── */
+#skills,
+#interests,
+#prof-links {
+  text-align: center;
+  padding: 3rem 2rem;
+  background-color: var(--purple-light);
+  /* tinted section bg */
+}
+
+#skills,
+#interests h2 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+#skills>p {
+  color: var(--muted);
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.skill,
+#interests li {
+  background: var(--bg);
+  border: 1.5px solid var(--purple);
+  border-radius: 50px;
+  /* pill shape */
+  padding: 0.5rem 1rem;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: background 0.15s, color 0.15s;
+}
+
+.skill:hover {
+  background: var(--purple);
+  color: #fff;
+  cursor: pointer;
+}
+
+#interests li:hover {
+  background: var(--purple);
+  color: #fff;
+  cursor: pointer;
+}
+
+#interests ul {
+  list-style-type: none;
+}
+
+#interests li {
+  margin: 0.5rem;
+}
+
+/* ── Certifications ── */
+#certifications,
+#goals,
+#project-links {
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+#certifications h3 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+/* wrap each cert in a card */
+.certificate-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--blue);
+  /* blue accent stripe */
+  border-radius: 8px;
+  padding: 0.75rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 600px;
+  margin: 0 auto 0.75rem;
+  text-align: left;
+}
+
+.certificate-link {
+  color: var(--blue);
+  font-weight: 700;
+  font-size: 0.85rem;
+  background: var(--blue-light);
+  padding: 4px 10px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.certificate-link:hover {
+  background: var(--blue);
+  color: #fff;
+}
+
+.certificate-link:visited {
+  color: var(--blue);
+}
+
+#goals h2 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 1.5rem;
+}
+
+/* ── Carousel Section ── */
+.carousel-wrapper {
+  width: 100%;
+  /* full width for background */
+  background-color: var(--purple-light);
+  /* purple goes full width */
+  padding: 3rem 2rem;
+  padding-bottom: 4rem;
+  /* breathing room top/bottom */
+}
+
+.carousel-wrapper h2 {
+  text-align: center;
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+#projects-carousel {
+  max-width: 900px;
+  /* carousel stays 900px */
+  margin: 0 auto;
+  /* centered */
+  text-align: center;
+  /* remove the old background from here */
+}
+
+.carousel-item img {
+  border-radius: 16px;
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  filter: brightness(85%);
+}
+
+/* Caption styling */
+.carousel-caption {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  bottom: 30px;
+}
+
+/* Caption text */
+.carousel-caption h5 {
+  color: var(--text);
+  font-weight: 800;
+}
+
+.carousel-caption p {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+/* Controls (arrows) */
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: var(--purple);
+  border-radius: 50%;
+  padding: 10px;
+}
+
+
+.carousel-indicators .active {
+  background-color: var(--blue);
+}
+
+/* __ project __ */
+/* #project-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+#project-links .card {
+  width: 18rem;
+  border: none;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--bg);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease;
+} */
+#project-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+#project-links .card {
+  width: 100%;
+  border-radius: 13px;
+  /* let grid control sizing */
+  transition: all 0.2s ease;
+}
+
+#project-links .card:hover {
+  transform: translateY(-6px);
+  cursor: pointer;
+}
+
+/* project link button */
+.project-link {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--blue);
+  background: var(--blue-light);
+  padding: 6px 12px;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.2s ease;
+}
+
+.project-link:hover {
+  background: var(--blue);
+  color: #fff;
+  text-decoration: none;
+}
+.card-img-wrapper {
+  height: 200px;
+  background-color: #f0eeff;  /* your purple-light tone */
+  border-top-left-radius: 13px;
+  border-top-right-radius: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.card-img-top {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 10px;
+}
+
+.card-text {
+  color: var(--muted);
+  font-weight: 600;
+}
+
+/* __ contacts __ */
+
+#prof-links h2 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+}
+
+#prof-links li {
+  background: var(--bg);
+  border: 1.5px solid var(--purple);
+  border-radius: 50px;
+  /* pill shape */
+  padding: 0.5rem 1rem;
+  color: var(--muted);
+  font-weight: 700;
+  font-size: 0.9rem;
+  list-style-type: none;
+  margin: 0.3rem;
+  transition: background 0.15s, color 0.15s;
+}
+
+#prof-links li:hover {
+  background: var(--purple);
+  color: #fff;
+  cursor: pointer;
+}
+
+.profile-link {
+  text-decoration: none;
+  color: var(--muted);
+}
+
+.profile-link:hover {
+  text-decoration: none;
+  color: var(--bg);
+}
+
+/* ── Footer ── */
+footer {
+  padding: 1rem 1.5rem;
+  background-color: var(--text);
+  /* matches navbar for bookend effect */
+  color: var(--bg);
+  /* purple script on dark bg */
+  font-size: 1rem;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* ── Responsiveness ── */
+
+@media (max-width: 768px) {
+  .carousel-caption {
+    padding: 0.5rem 0.8rem;
+    bottom: 10px;
+  }
+
+  .carousel-caption h5 {
+    font-size: 0.9rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .carousel-caption p {
+    font-size: 0.7rem;
+    margin: 10px;
+  }
+
+  .carousel-indicators {
+    bottom: -10px;
+    /* pushes them BELOW the image */
+  }
+}
+
+@media (min-width: 992px) {
+  #navbarNav {
+    display: flex;
+    justify-content: flex-end;
+  }
+
+  .intro {
+    padding: 10rem 12rem 8rem;
+  }
+
+  #interests ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #interests li {
+    width: 42%;
+    margin: 0.2rem;
+  }
+
+  #goals p {
+    color: var(--muted);
+    margin: 0 auto;
+    line-height: 1.7;
+  }
+
+  #prof-links ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  #prof-links li {
+    width: 50%;
+    margin: 0.2rem;
+  }
+}
